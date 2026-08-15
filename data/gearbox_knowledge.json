@@ -298,7 +298,7 @@
     },
     {
       "make": "Nissan",
-      "name_patterns": ["xtronic", "cvt"],
+      "name_patterns": ["xtronic", "cvt", "x-?tr\\b", "x-?tronic"],
       "type": "cvt",
       "clutch": "wet",
       "risks": ["Nissan Xtronic CVT er mindre egnet til vedvarende tung anhaengertraek"],
